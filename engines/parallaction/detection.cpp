@@ -172,7 +172,7 @@ static const PARALLACTIONGameDescription gameDescriptions[] = {
 					   "russia.fnt", "57f85ff62aeca6334fdcaf718e313b49", 18344),
 			Common::UNK_LANG,
 			Common::kPlatformDOS,
-			ADGF_UNSTABLE,
+			ADGF_TESTING,
 			GUIO2(GUIO_NOSPEECH, GAMEOPTION_TTS)
 		},
 		GType_BRA,
@@ -200,7 +200,7 @@ static const PARALLACTIONGameDescription gameDescriptions[] = {
 			AD_ENTRY1s("request.win", "7a844b9518310e4cc72eabb9c0340314", 6497),
 			Common::UNK_LANG,
 			Common::kPlatformAmiga,
-			ADGF_UNSTABLE,
+			ADGF_TESTING,
 			GUIO2(GUIO_NOSPEECH, GAMEOPTION_TTS)
 		},
 		GType_BRA,
